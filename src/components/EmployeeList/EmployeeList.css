@@ -1,0 +1,68 @@
+.stats-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stats-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.stats-card-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stats-card-title {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.stats-card-value {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.stats-card-blue .stats-card-value {
+    color: #667eea;
+}
+
+.stats-card-green .stats-card-value {
+    color: #10b981;
+}
+
+.stats-card-purple .stats-card-value {
+    color: #8b5cf6;
+}
+
+.stats-card-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.2;
+}
+
+.stats-card-icon-blue {
+    background: #667eea;
+    color: #667eea;
+}
+
+.stats-card-icon-green {
+    background: #10b981;
+    color: #10b981;
+}
+
+.stats-card-icon-purple {
+    background: #8b5cf6;
+    color: #8b5cf6;
+}
